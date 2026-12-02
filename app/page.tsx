@@ -111,10 +111,10 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/55" />
         <div className="relative z-10 max-w-4xl mx-auto px-4 text-center text-white">
           <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight mb-6 drop-shadow-lg">
-            Veteran-owned lawn care that shows up and does it right.
+            Veteran-owned lawn care in Alachua County
           </h1>
           <p className="text-lg sm:text-xl text-white/90 mb-10 max-w-2xl mx-auto">
-            Serving Alachua County and the surrounding area. Reliable, detailed, and easy to reach. Excellence starts at the root.
+            Get mowing, edging, trimming, and blowing from a local, insured crew. Tell us what your property needs and grab a free quote.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center flex-wrap">
             <a
