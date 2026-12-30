@@ -45,6 +45,11 @@ export function getAllPostSlugs(): string[] {
   const fileNames = fs.readdirSync(postsDirectory)
   return fileNames
     .filter((name) => name.endsWith('.md'))
+    .filter((name) => {
+      // Posts marked draft: true stay in the repo but are not published
+      const { data } = matter(fs.readFileSync(path.join(postsDirectory, name), 'utf8'))
+      return data.draft !== true
+    })
     .map((name) => name.replace(/\.md$/, ''))
 }
 
